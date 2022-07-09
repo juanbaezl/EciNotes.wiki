@@ -8,7 +8,7 @@ El proyecto lo puede ver en el siguiente link: [App Eci Notes](https://ecinotes.
 
 ## Descripción
 
-La toma de apuntes es una metodología básica a la hora de estudiar y repasar temas en las universidades, según Sandra Espino-Datsira en su estudio [La toma de apuntes. Visión de los estudiantes universitarios mexicanos](https://www.redalyc.org/jatsRepo/2991/299151245004/html/index.html) la mayoría de los estudiantes usa estos apuntes tal como lo podemos ver en la siguiente tabla.
+La toma de apuntes es una metodología básica a la hora de estudiar y repasar temas en las universidades, según Sandra Espino-Datsira en su estudio [La toma de apuntes. Visión de los estudiantes universitarios mexicanos](https://www.redalyc.org/jatsRepo/2991/299151245004/html/index.html).
 
 Aquí nos damos cuenta de que más del 70% de los estudiantes encuestados en este estudio toman apuntes a diario y que solamente un 4.9% no toma apuntes.
 
